@@ -11,6 +11,9 @@ Welcome to my central homelab repository! This codebase and documentation hub tr
 | **Hypervisor Host** | HP Z440 Workstation (8 total RAM slots, 2 occupied) | Runs **Proxmox VE** hypervisor hosting virtual machines and container environments. |
 | **Storage / NAS** | OpenMediaVault NAS | Network-attached storage for backups, media, and persistent data volumes. |
 | **Edge / Compute** | Raspberry Pi 3 | Low-power companion node for auxiliary network services and lightweight monitoring. |
+| **VPN Firewall / Gateway** | ZyXEL ZyWALL 310 | Perimeter firewall and VPN gateway for the lab network. |
+| **Core / Distribution Switch** | HPE 1920-24G (JG924A) | Core/distribution switching for the lab network. |
+| **PoE+ Access Switch** | Luxul XFS-1816P | PoE+ access-layer switching for endpoints and powered devices. |
 
 ---
 

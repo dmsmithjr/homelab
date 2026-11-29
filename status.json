@@ -1,0 +1,11 @@
+{
+  "updated": "2026-11-29T07:15:01Z",
+  "uptime_seconds": 4142,
+  "pve_version": "9.2.24",
+  "cpu_cores": 8,
+  "load_1m": 0.01,
+  "mem_total_kb": 16279436,
+  "mem_available_kb": 14348196,
+  "vms": { "running": 0, "total": 0 },
+  "containers": { "running": 0, "total": 0 }
+}
